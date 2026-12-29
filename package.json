@@ -1,0 +1,23 @@
+{
+  "name": "starfall",
+  "version": "1.0.0",
+  "description": "STARFALL - a neon retro-arcade 2D space shooter built with Phaser 3 and WebGL",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "audio": "node scripts/generate-audio.mjs",
+    "vendor:phaser": "node scripts/vendor-phaser.mjs"
+  },
+  "keywords": [
+    "phaser",
+    "game",
+    "space-shooter",
+    "html5",
+    "webgl"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "phaser": "^3.90.0"
+  }
+}

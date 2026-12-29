@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="STARFALL is a neon retro-arcade 2D space shooter built with Phaser 3 and WebGL."
+    />
+    <title>STARFALL — 2D Arcade Space Shooter</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="game-container" aria-label="STARFALL game">
+      <div id="loading">
+        <span class="loading-star">✦</span>
+        <span>STARFALL</span>
+        <small>INITIALIZING WEBGL</small>
+      </div>
+    </main>
+    <div class="scanlines" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+    <noscript>STARFALL requires JavaScript to run.</noscript>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
